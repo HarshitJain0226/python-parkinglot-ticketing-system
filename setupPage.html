@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parking Ticketing System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="parkingDetail">
+        <div  class="inputField">
+            <p id="detailText">Enter Parking lot name:</p>
+            <input type="text" name="ParkingLotName" class="inputField" id="lotName" placeholder="Parking lot Name">
+        </div>
+        <div class="inputField">
+            <p id="detailText">Max Vehicle size Allowed:</p>
+            <select class="inputField">
+                <option value="2">2 Wheeler</option>
+                <option value="6">4 to 6 Wheeler</option>
+                <option value="12">8 to 12 Wheeler</option>
+                <option value="16">12+ Wheeler</option>
+            </select>
+        </div>
+        <div class="inputField">
+            <p id="detailText">Set a security password: </p>
+            <input type="text" name="password" id="pwd">
+        </div class ="inputField">
+        <button class="submitButton">Submit</button>
+    </div>
+</body>
+</html>
